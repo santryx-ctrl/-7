@@ -1,4 +1,3 @@
-// Данные для поп-апа
 const games = {
   design: {t:'Design Masters', p:'Станьте дизайнером интерьеров! Проходите уровни матч-3, создавайте собственные дизайны и интерьеры, следите за историей и знакомьтесь с персонажами.', i:'images/design-masters.jpg'},
   makeup: {t:'Perfect Makeup 3D', p:'Добро пожаловать в мир макияжа! Выбирайте кисти, цвета и оттенки губной помады, подводки для глаз и пудры, чтобы добиться превосходного результата.', i:'images/perfect-makeup.jpg'},
@@ -16,13 +15,11 @@ document.querySelectorAll('[data-popup]').forEach(b => b.addEventListener('click
 document.getElementById('popupClose').addEventListener('click', () => popup.close());
 popup.addEventListener('click', e => { if (e.target === popup) popup.close(); });
 
-// Слайдер «Последние проекты»
 const cards = document.getElementById('cards');
 const step = () => cards.querySelector('.card').offsetWidth + 40;
 document.getElementById('next').addEventListener('click', () => cards.scrollBy({left: step(), behavior: 'smooth'}));
 document.getElementById('prev').addEventListener('click', () => cards.scrollBy({left: -step(), behavior: 'smooth'}));
 
-// Индикатор разделов справа
 const labels = {hero:'наши работы', games:'ИГРы', projects:'проекты'};
 const dots = document.querySelectorAll('.pager__dots i');
 const io = new IntersectionObserver(es => es.forEach(e => {
