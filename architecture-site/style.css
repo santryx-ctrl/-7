@@ -1,4 +1,3 @@
-/* Палитра */
 :root {
   --header: #2f3a44;
   --row1: #dde3e8;
@@ -25,7 +24,6 @@ a {
   text-decoration: none;
 }
 
-/* Шапка */
 .header {
   background: var(--header);
   color: #ffffff;
@@ -50,7 +48,6 @@ a {
   text-decoration: underline;
 }
 
-/* Большая картинка */
 .hero {
   position: relative;
   background: var(--header);
@@ -89,7 +86,6 @@ a {
   margin-top: 0;
 }
 
-/* Ряды с карточками */
 .row {
   padding: 28px 32px 32px;
 }
@@ -147,7 +143,6 @@ a {
   font-size: 14px;
 }
 
-/* Подвал */
 .footer {
   background: var(--gray);
   text-align: center;
@@ -160,14 +155,12 @@ a {
   margin: 0;
 }
 
-/* Планшет: 2 колонки */
 @media (max-width: 900px) {
   .cards {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* Телефон: 1 колонка, меню столбиком */
 @media (max-width: 600px) {
   .header {
     flex-direction: column;
